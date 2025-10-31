@@ -1,0 +1,1044 @@
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    color-adjust: exact; 
+    print-color-adjust: exact;}
+  }
+
+.h {
+  font-size: 3rem;
+}
+
+h1 {
+  font-size: 1.8rem;
+}
+
+p {
+  font-size: 1.1rem;
+}
+
+.p1 {
+  font-size: 1.1rem;
+  color: white;
+  margin: 0;
+}
+
+.p2 {
+  font-size: 0.8rem;
+}
+
+:root {
+	
+	--nav-height: 60px;
+    --nav-boxshadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    --nav-color: #303030;
+
+    padding-top: var(--nav-height);
+		
+}
+
+@media only screen and (max-width: 319px) {
+    .nav__link{display: none;}
+    .nav_icon{display: none;}
+
+    .link-container{flex-direction: column; gap: 2em}
+
+    #form{min-width: 18em;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{max-width: 80%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: column; gap: 2em; max-width: 30em;}
+
+    .services{flex-direction: column;}
+    .services-group1, .services-group2, .services-group3{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 100%; min-height: 14em;}
+ 
+    .photos{flex-direction: column;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 100%; min-height: 200px;}
+    .photo-group2 div{min-width: 100%; min-height: 200px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: column; gap: 0.3em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 0.3em;}
+    .color-btn{width: 6em; height: 3.5em;}
+  }
+
+@media only screen and (min-width: 320px) and (max-width: 360px) {
+    
+    .nav_icon{display: none;}
+    .nav__link{display: none;}
+
+    .link-container{flex-direction: column; gap: 2em}
+
+    #form {min-width: 100%;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{width: 80%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: column; gap: 2em; max-width: 30em;}
+
+    .services{flex-direction: column;}
+    .services-group1, .services-group2, .services-group3{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 100%; min-height: 14em;}
+  
+    .photos{flex-direction: column;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 100%; min-height: 200px;}
+    .photo-group2 div{min-width: 100%; min-height: 200px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: column; gap: 0.3em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 0.3em;}
+    .color-btn{width: 6em; height: 3.5em;}
+  }
+
+@media only screen and (min-width: 361px) and (max-width: 395px) {
+    .nav__link{display: none;}
+    .nav_icon{display: none;}
+
+    .link-container{flex-direction: column; gap: 2em}
+
+    #form {min-width: 100%;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{width: 80%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: column; gap: 2em; max-width: 30em;}
+
+    .services{flex-direction: column;}
+    .services-group1, .services-group2, .services-group3{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 100%; max-width: 22em; min-height: 14em;}
+  
+    .photos{flex-direction: column;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 100%; min-height: 260px;}
+    .photo-group2 div{min-width: 100%; min-height: 260px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: column; gap: 0.5em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 0.5em;}
+    .color-btn{width: 7em; height: 4em;}
+  }
+
+@media only screen and (min-width: 396px) and (max-width: 432px) {
+    .nav__link{display: none;}
+    .nav_icon{display: none;}
+
+    .link-container{flex-direction: row; gap: 2em}
+
+    #form {min-width: 100%;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{width: 80%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: column; gap: 2em; max-width: 30em;}
+
+    .services{flex-direction: column;}
+    .services-group1, .services-group2, .services-group3{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 100%; max-width: 22em; min-height: 14em;}
+  
+    .photos{flex-direction: column;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 100%; min-height: 260px;}
+    .photo-group2 div{min-width: 100%; min-height: 260px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: column; gap: 0.5em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 0.5em;}
+    .color-btn{width: 7.5em; height: 4em;}
+  }
+  
+@media only screen and (min-width: 433px) and (max-width: 504px) {
+    .nav__link{display: none;}
+    .nav_icon{display: none;}
+
+    .link-container{flex-direction: row; gap: 2em}
+
+    #form {min-width: 26em;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{width: 80%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: column; gap: 2em; max-width: 30em;}
+
+    .services{flex-direction: column;}
+    .services-group1, .services-group2, .services-group3{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 50%; max-width: 22em; min-height: 14em;}
+  
+    .photos{flex-direction: column;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 100%; min-height: 280px;}
+    .photo-group2 div{min-width: 100%; min-height: 280px;}
+
+    .color-btns{flex-direction: row; gap: 3em;}
+    .color-flex{flex-direction: column; gap: 0.5em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 0.5em;}
+    .color-btn{width: 8em; height: 4.5em;}
+  }
+
+@media only screen and (min-width: 505px) and (max-width: 570px) {
+    .nav__link{display: none;}
+
+    .link-container{flex-direction: row; gap: 4em}
+
+    #form {min-width: 26em;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{width: 90%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: column; gap: 2em; max-width: 100%;}
+
+    .services{flex-direction: column;}
+    .services-group1, .services-group2, .services-group3{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 70%; max-width: 22em; min-height: 14em;}
+  
+    .photos{flex-direction: column;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 100%; min-height: 320px;}
+    .photo-group2 div{min-width: 100%; min-height: 320px;}
+
+    .color-btns{flex-direction: row; gap: 3em;}
+    .color-flex{flex-direction: column; gap: 0.5em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 0.5em;}
+    .color-btn{width: 9em; height: 4.5em;}
+  }
+
+@media only screen and (min-width: 571px) and (max-width: 600px) {
+    .nav__link{display: none;}
+
+    .link-container{flex-direction: row; gap: 5em}
+
+    #form {min-width: 26em;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{max-width: 100%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: column; gap: 2em; max-width: 100%;}
+
+    .services{flex-direction: column; justify-content: center;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 50%; max-width: 15em; min-height: 14em;}
+  
+    .photos{flex-direction: column;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 100%; min-height: 360px;}
+    .photo-group2 div{min-width: 100%; min-height: 360px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: row; gap: 2em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 0.5em;}
+    .color-btn{width: 6.5em; height: 4em;}
+  }
+
+@media only screen and (min-width: 601px) and (max-width: 768px) {
+    .nav__link{display: none;}
+
+    .link-container{flex-direction: row; gap: 5em}
+
+    #form {min-width: 26em;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{max-width: 100%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .entrepreneurs, .presentation{max-width: 80%; align-self: center;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: column; gap: 2em; max-width: 80%; align-self: center;}
+
+    .services{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 50%; max-width: 20em; min-height: 14em;}
+  
+    .photos{flex-direction: column;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 100%; min-height: 400px;}
+    .photo-group2 div{min-width: 100%; min-height: 400px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: row; gap: 2em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 0.5em;}
+    .color-btn{width: 6.5em; height: 4em;}
+  }
+
+@media only screen and (min-width: 769px) and (max-width: 810px) {
+    .nav__link{display: none;}
+
+    .link-container{flex-direction: row; gap: 5em}
+
+    #form {min-width: 26em;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{max-width: 70%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .entrepreneurs, .presentation{max-width: 90%; align-self: center;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: row; gap: 2em; width: 90%; min-height: 18em; align-self: center;}
+    .review1, .review2, .review3, .review-title{width: 50em;}
+
+    .services{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 50%; max-width: 20em; min-height: 14em;}
+  
+    .photos{flex-direction: row;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 50%; min-height: 200px;}
+    .photo-group2 div{min-width: 50%; min-height: 200px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: row; gap: 2em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 1em;}
+    .color-btn{  width: 9em; height: 4.5em;}
+  }
+
+@media only screen and (min-width: 811px) and (max-width: 884px) {
+    .nav__link{display: none;}
+
+    .link-container{flex-direction: row; gap: 5em}
+
+    #form {min-width: 26em;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{max-width: 60%;}
+    .who-arewe{flex-direction: column; width: 100%; gap: 3em;}
+    .entrepreneurs, .presentation{max-width: 90%; align-self: center;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: row; gap: 2em; width: 90%; min-height: 18em; align-self: center;}
+    .review1, .review2, .review3, .review-title{width: 50em;}
+
+    .services{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 50%; max-width: 20em; min-height: 14em;}
+  
+    .photos{flex-direction: row;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 50%; min-height: 250px;}
+    .photo-group2 div{min-width: 50%; min-height: 250px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: row; gap: 2em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 1em;}
+    .color-btn{  width: 10em; height: 5em;}
+  }
+
+@media only screen and (min-width: 885px) and (max-width: 1024px) {
+    .link-container{flex-direction: row; gap: 5em}
+
+    #form {min-width: 26em;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .services{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 50%; max-width: 20em; min-height: 14em;}
+  
+    .home-title{max-width: 50%;}
+    .who-arewe{flex-direction: row; width: 100%; gap: 3em;}
+    .entrepreneurs, .presentation{width: 50%; height: 37em; align-self: center;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: row; gap: 2em; width: 100%; height: 18em; align-self: center;}
+    .review1, .review2, .review3, .review-title{width: 50%;}
+
+    .photos{flex-direction: row;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 50%; min-height: 280px;}
+    .photo-group2 div{min-width: 50%; min-height: 280px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: row; gap: 2em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 1em;}
+    .color-btn{  width: 10em; height: 5em;}
+  }
+
+@media only screen and (max-width: 999px) {
+  .nav__link{display: none;}
+}
+
+@media only screen and (min-width: 1025px) and (max-width: 1199px) {
+    .link-container{flex-direction: row; gap: 5em}
+
+    #form {min-width: 26em;}
+    #contact-container{flex-direction: column; align-items: center; gap:1em;}
+
+    .home-title{max-width: 50%;}
+    .who-arewe{flex-direction: row; width: 100%; gap: 3em; justify-content: center; align-items: center;}
+    .entrepreneurs, .presentation{width: 50%; height: 27em;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: row; gap: 2em; width: 100%; height: 15em; align-self: center;}
+    .review1, .review2, .review3, .review-title{width: 50%;}
+
+    .services{flex-direction: row;}
+    .services-group1, .services-group2, .services-group3{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 50%; max-width: 19em; min-height: 14em;}
+  
+    .photos{flex-direction: row;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 50%; min-height: 320px;}
+    .photo-group2 div{min-width: 50%; min-height: 320px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: row; gap: 2em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 1em;}
+    .color-btn{  width: 10em; height: 5em;}
+  }
+
+@media only screen and (min-width: 1200px) {
+    .link-container{flex-direction: row; gap: 5em}
+
+    #form {min-width: 26em;}
+    #contact-container{flex-direction: row; gap: 5em;}
+
+    .home-title{max-width: 50%;}
+    .who-arewe{flex-direction: row; width: 100%; gap: 3em; justify-content: center; align-items: center;}
+    .entrepreneurs, .presentation{width: 50%; height: 27em;}
+    .from-customers{flex-direction: column; gap: 2em;}
+    .reviews1, .reviews2{flex-direction: row; gap: 2em; width: 100%; height: 15em; align-self: center;}
+    .review1, .review2, .review3, .review-title{width: 50%;}
+
+    .services{flex-direction: row;}
+    .services-group1, .services-group2, .services-group3{flex-direction: column;}
+    .service-1, .service-2, .service-3, .service-4, .service-5, .service-6{min-width: 50%; max-width: 19em; min-height: 14em;} 
+ 
+    .photos{flex-direction: row;}
+    .photo-group1, .photo-group2{flex-direction: column;}
+    .photo-group1 div{min-width: 50%; min-height: 350px;}
+    .photo-group2 div{min-width: 50%; min-height: 350px;}
+
+    .color-btns{flex-direction: row; gap: 2em;}
+    .color-flex{flex-direction: row; gap: 2em;}
+    .color-group1, .color-group2, .color-group3, .color-group4{flex-direction: column; gap: 1em;}
+    .color-btn{width: 10em; height: 5em;}
+  }
+
+/*Navigointipalkin ja dropdown muotoilut*/
+
+.nav {
+	width: 100%;
+	height: var(--nav-height);
+	position: fixed;
+	top: 0;
+	left: 0;
+	background: var(--nav-color);
+	display: flex;
+  flex-direction: row;
+	box-shadow: var(--nav-boxshadow);
+	transition: transform 0.2s;
+	z-index: 2;
+  word-wrap: nowrap;
+}
+
+.nav-size{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.nav-big {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 1em;
+  width: 80%;
+}
+
+.nav-small {
+  display: flex;
+	align-items: center;
+  flex-direction: row;
+  width: 20%;
+  gap: 0.5em
+}
+  
+.nav--hidden {
+	transform: translateY(calc(-1 * var(--nav-height)));
+	box-shadow: none;
+}
+  
+.nav__link {
+	color: #FFFFFF;
+	text-decoration: none;
+	font-weight: bold;
+	font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	font-size: 20px;
+	margin: 0 5px;
+	text-align: center;
+  }
+
+  .nav_icon {
+  width: 30px;
+	filter: invert();
+	margin-left: 30px;
+	margin-right: 10px;
+}
+
+.nav-menu-icon {
+  filter: invert(100%);
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+  align-self: center;
+}
+
+.dropdown-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown-btn img {
+  width: 30px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: #4b4b4b;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: #ffffff;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  margin-left: 1em;
+}
+
+/*Etusivun muotoilut*/
+
+.who-arewe {
+  display: flex;
+  justify-content: center;
+  margin-top: 5em;
+}
+
+.presentation {
+  background-color: rgba(52, 148, 186, 0.3);
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+.entrepreneurs, .presentation {
+  display: flex;
+  flex-direction: column;
+}
+
+.who-arewe-margin {
+  margin: 2em;
+}
+
+.line {
+  display: flex;
+  align-self: center;
+  width: 90%;
+  height: 4px;
+  border-radius: 20%;
+  margin: 5em;
+	background-color: #303030;
+}
+
+.from-customers{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.reviews1, .reviews2 {
+  display: flex;
+  justify-content: center;
+}
+
+.review-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.review1, .review2, .review3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgba(52, 148, 186, 0.3);
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+.review-margin {
+  margin: 2em;
+}
+
+.size {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin: 0 auto;
+  max-width: 1200px;
+  min-height: 100vh;
+  width: 100%;
+  gap: 1em;
+}
+
+.size::after {
+  content: "  ";
+}
+
+.home-title {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+  align-self: center;
+}
+
+.tapetointi {
+  display: flex;
+  flex-direction: column;
+  background-image: url("../assets/kmt/tapetointi.jpg");
+  background-size: cover;
+  height: 30em;
+  width: 100%;
+}
+
+.contact-button{
+  background-color: #3494BA;
+  border: none;
+  color: white;
+	width: 8em;
+  padding: 8px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 50px;
+  font-size: 14px;
+  margin: 5px 5px;
+  cursor: pointer;
+}
+
+/*Yhteystiedot sivun muotoilut*/
+
+iframe {
+  width: 100%;
+  height: 20em;
+  margin-top: 5em;
+}
+
+#contact-container {
+  display: flex;
+  min-width: 100%;
+  justify-content: center;
+  }
+
+#ul {
+  display: flex;
+  flex-direction: column;
+  float: left;
+  min-width: 15%;
+
+}
+
+.ul-group {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5em;
+}
+
+.socialmedia {
+  display: flex;
+  flex-direction: column;
+}
+
+.socialmedia-links {
+  display: flex;
+  flex-direction: row;
+  gap: 2em;
+}
+
+.socialmedia-icon {
+  width: 50px;
+}
+
+#form {
+  display:flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  float: right;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-style: solid;
+  border-width: 1px;
+  gap: 1em;
+
+  }
+
+  .form-group {
+  display:flex;
+  flex-direction: column;
+  width: 85%;
+  gap: 1em;
+}
+
+span {
+  color: red;
+}
+
+input:focus {
+  outline: none;
+}
+
+input[type="text"] {
+  flex:1;
+  width: 100%;
+  border: none;
+  border-bottom: solid;
+  border-width: 1px;
+}
+
+textarea {
+  resize: none;
+  width: 100%;
+	height: 8em;
+}
+
+input[type="submit"] {
+  background-color: #3494BA;
+  border: none;
+  color: white;
+	width: 100%;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 5px 5px;
+  cursor: pointer;
+}
+
+/*Palvelut sivun muotoilut*/
+
+.services{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5em;
+  gap: 3em;
+}
+
+.services-group1, .services-group2, .services-group3 {
+  display: flex;
+  gap: 2em;
+}
+
+.service-1, .service-2, .service-3, .service-4, .service-5, .service-6 {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  background-color: rgba(52, 148, 186, 0.3);
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+.service-text{
+  margin-right: 1em;
+  margin-left:  1em;
+}
+
+/*Galleria sivun muotoilut*/
+
+.photos{
+  display: flex;
+  gap: 1em;
+  margin-top: 5em;
+}
+
+.photo-group1, .photo-group2{
+  display: flex;
+  width: 100%;
+  gap: 1em;
+}
+
+.photo-group1 > div:nth-child(1){
+  background-image: url("../assets/kmt/kuva1.jpg");
+  background-size: cover;
+}
+.photo-group1 > div:nth-child(2){
+  background-image: url("../assets/kmt/kuva2.jpg");
+  background-size: cover;
+}
+.photo-group1 > div:nth-child(3){
+  background-image: url("../assets/kmt/kuva3.jpg");
+  background-size: cover;
+}
+.photo-group1 > div:nth-child(4){
+  background-image: url("../assets/kmt/kuva4.jpg");
+  background-size: cover;
+}
+.photo-group1 > div:nth-child(5){
+  background-image: url("../assets/kmt/kuva5.jpg");
+  background-size: cover;
+}
+
+.photo-group2 > div:nth-child(1){
+  background-image: url("../assets/kmt/kuva10.jpg");
+  background-size: cover;
+}
+.photo-group2 > div:nth-child(2){
+  background-image: url("../assets/kmt/kuva11.jpg");
+  background-size: cover;
+}
+.photo-group2 > div:nth-child(3){
+  background-image: url("../assets/kmt/kuva12.jpg");
+  background-size: cover;
+}
+.photo-group2 > div:nth-child(4){
+  background-image: url("../assets/kmt/kuva13.jpg");
+  background-size: cover;
+}
+.photo-group2 > div:nth-child(5){
+  background-image: url("../assets/kmt/kuva14.jpg");
+  background-size: cover;
+  background-repeat: none;
+}
+
+.titles {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+/*Värikartta sivun muotoilut*/
+
+.colormap {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 5em;
+  background-color: rgba(52, 148, 186, 0.3);
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+.colormap-intro {
+  display: flex;
+  align-self: center;
+  max-width: 29em;
+  margin-top: 5em;
+  margin-right: 1em;
+  margin-left: 1em;
+}
+
+.btn2 {
+  display: flex;
+  align-self: center;
+}
+
+.btn3 {
+  display: flex;
+  align-self: center;
+  margin-top: 2em;
+}
+
+.print {
+  display: flex;
+  margin-top: 1em;
+  margin-right: 1em;
+  margin-left: 1em;
+  align-self: center;
+  justify-content: flex-end;
+  max-width: 30em;
+  gap: 1em;
+}
+
+.print-btn {
+  display: flex;
+  cursor: pointer;
+  height: 40px;
+}
+
+.colorchips {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 15em;
+  justify-content: center;
+  position: relative;
+  margin-top: 5em;
+}
+
+.colorchips > div {
+  cursor: pointer;
+  position: relative;
+}
+
+.colorchips > div .hex-code {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+}
+
+
+.colorchip1, .colorchip2, .colorchip3 {
+  display: flex;
+  width: 10em;
+  height: 15em;
+}
+
+.color-btns {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  align-items: center;
+  margin-top: 5em;
+}
+
+.color-flex {
+  display: flex;
+}
+
+.color-group1, .color-group2, .color-group3, .color-group4 {
+  display: flex;
+}
+
+.color-btn {
+  display: flex;
+  position: relative;
+  cursor: pointer;
+}
+
+.colorchips > div:nth-child(1) {
+  background-color: #343148;
+}
+.colorchips > div:nth-child(2) {
+  background-color: #F0EAD6;
+}
+.colorchips > div:nth-child(3) {
+  background-color: #615550;
+}
+
+
+.color1 > div:nth-child(1) {
+  background-color: #DD4132;
+}
+.color2 > div:nth-child(1) {
+  background-color: #C62168;
+}
+.color3 > div:nth-child(1) {
+  background-color: #755139;
+}
+.color4 > div:nth-child(1) {
+  background-color: #D2C29D;
+}
+
+
+.color5 > div:nth-child(1) {
+  background-color: #9E1030;
+}
+.color6 > div:nth-child(1) {
+  background-color: #8D9440;
+}
+.color7 > div:nth-child(1) {
+  background-color: #D69C2F;
+}
+.color8 > div:nth-child(1) {
+  background-color: #343148;
+}
+
+
+.color9 > div:nth-child(1) {
+  background-color: #FE840E;
+}
+.color10 > div:nth-child(1) {
+  background-color: #FFD662;
+}
+.color11 > div:nth-child(1) {
+  background-color: #616247;
+}
+.color12 > div:nth-child(1) {
+  background-color: #F0EAD6;
+}
+
+
+.color13 > div:nth-child(1) {
+  background-color: #FF6F61;
+}
+.color14 > div:nth-child(1) {
+  background-color: #00539C;
+}
+.color15 > div:nth-child(1) {
+  background-color:  #E8B5CE;
+}
+.color16 > div:nth-child(1) {
+  background-color: #615550;
+}
+
+/*Footer muotoilut*/
+
+.link-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 5em;
+  background-color: #3494BA;
+  box-shadow: var(--nav-boxshadow);
+}
+
+.link-container {
+  display: flex;
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.KMT {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1em;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.link-box-incons {
+  width: 20px;
+  margin-right: 5px;
+}
+
+.icons-center {
+  display: flex;
+  flex-direction: row;
+}
+
+.footer {
+	width: 100%;
+	height: var(--nav-height);
+  float: left;
+  font-size: 18px;
+	background: var(--nav-color);
+	left: 0;
+	justify-content: center;
+	align-items: center;
+  text-align: center;
+	display: flex;
+}

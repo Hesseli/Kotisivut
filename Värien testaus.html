@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="styles/Tyyli.css" rel="stylesheet" type="text/css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script defer src="javascript/navbar.js"></script>
+    <script src="javascript/dropdown.js"></script>
+    <script defer src="javascript/colorbuttons.js"></script>
+    <script defer src="javascript/print.js"></script>
+    <title>KMT/Värikartta</title>
+</head>
+<body>
+<div id="nav-bar">
+    <div class="nav">
+        <div class="nav-size">
+
+            <div class="nav-small">
+                <div><img src="assets/kmt/Logo.png" alt="logo" class="logo"></div>
+                <div class="dropdown"><button class="dropdown-btn"><img src="assets/kmt/menu.png" alt="menu" class="nav-menu-icon"></button>
+                    <div class="dropdown-content">
+                        <a href="kmt.html">Etusivu</a>
+                        <a href="Palvelut.html">Palvelut</a>
+                        <a href="Galleria.html">Galleria</a>
+                        <a href="Värien testaus.html">Värikartta</a>
+                        <a href="Yhteystiedot.html">Yhteystiedot</a>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="nav-big">
+                <a href="kmt.html"><img src="assets/kmt/home.png" alt="koti" class="nav_icon"></a>
+                <div class="hide"><a href="kmt.html" class="nav__link">Etusivu </a></div>
+                <a href="Palvelut.html"><img src="assets/kmt/services.png" alt="palvelut" class="nav_icon"></a>
+                <div class="hide"><a href="Palvelut.html" class="nav__link">Palvelut</a></div>
+
+                <a href="Galleria.html"><img src="assets/kmt/gallery.png" alt="galleria" class="nav_icon"></a>
+                <div class="hide"><a href="Galleria.html" class="nav__link">Galleria</a></div>
+                <a href="Värien testaus.html"><img src="assets/kmt/color change.png" alt="paletti" class="nav_icon"></a>
+                <div class="hide"><a href="Värien testaus.html" class="nav__link">Värikartta</a></div>
+
+                <a href="Yhteystiedot.html"><img src="assets/kmt/Phone.png" alt="kontakti" class="nav_icon"></a>
+                <div class="hide"><a href="Yhteystiedot.html" class="nav__link">Yhteystiedot</a></div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="size">
+    <div class="tapetointi">
+        <div class="titles"><h1  class="h">Värikartta</h1></div>
+    </div>
+    <div class="colormap">
+        <div class="colormap-intro"><p>Tällä sivulla voit vertailla ja valita juuri sinulle mieluisimman väriyhdistelmän. Mikäli tarvitset apua värien valinnassa, otathan yhteyttä, niin autamme sinua löytämään kotiisi uuden ilmeen.</p></div>
+
+        <div class="btn2"><a href="Yhteystiedot.html" class="contact-button">Ota yhteyttä</a></div>
+
+        <div class="colorchips">
+            <div class="colorchip1">&nbsp;<div class="hex-code">&nbsp;</div></div>
+            
+            <div class="colorchip2">&nbsp;<div class="hex-code">&nbsp;</div></div>
+            
+            <div class="colorchip3">&nbsp;<div class="hex-code">&nbsp;</div></div>
+
+        </div>
+
+        <div class="print">
+            <div><p class="p2">Klikkaa aktiiviseksi yksi värilastuista, sitten valitse alta mieleisesi väri lastuun.<br>Voit myös tulostaa mieleisesi värilastut, huomaathan kuitenkin, että todellinen lopputulos voi poiketa esitetystä. 
+                Jos värit eivät näy oikein tulostusnäkymässä, varmistathan että tulostusasetuksista on hyväksytty kohta "background graphics".
+                Vaihtoehtoisesti voit myös tilata meiltä valmiin värikartan hintaan 2.70€.</p></div>
+            <div onclick="printColorChips()" class="print-btn"><img src="assets/kmt/Printteri.png"></div>
+        </div>
+
+        <div class="btn3"><button class="contact-button" onclick="clearColorChips()">Tyhjennä valinnat</button></div>
+        
+        <div class="color-btns">
+            <div class="color-flex">
+                <div class="color-group1">
+                    <div class="color1">
+                        <div class="color-btn" data-color="#DD4132">&nbsp;</div>
+                        <div><p>#DD4132</p></div>
+                    </div>
+
+                    <div class="color2">
+                        <div class="color-btn" data-color="#C62168">&nbsp;</div>
+                        <div><p>#C62168</p></div>
+                    </div>
+
+                    <div class="color3">
+                        <div class="color-btn" data-color="#755139">&nbsp;</div>
+                        <div><p>#755139</p></div>
+                    </div>
+
+                    <div class="color4">
+                        <div class="color-btn" data-color="#D2C29D">&nbsp;</div>
+                        <div><p>#D2C29D</p></div>
+                    </div>
+                </div>
+
+                <div class="color-group2">
+                    <div class="color5">
+                        <div class="color-btn" data-color="#9E1030">&nbsp;</div>
+                        <div><p>#9E1030</p></div>
+                    </div>
+
+                    <div class="color6">
+                        <div class="color-btn" data-color="#8D9440">&nbsp;</div>
+                        <div><p>#8D9440</p></div>
+                    </div>
+
+                    <div class="color7">
+                        <div class="color-btn" data-color="#D69C2F">&nbsp;</div>
+                        <div><p>#D69C2F</p></div>
+                    </div>
+
+                    <div class="color8">
+                        <div class="color-btn" data-color="#343148">&nbsp;</div>
+                        <div><p>#343148</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="color-flex">
+                <div class="color-group3">
+                    <div class="color9">
+                        <div class="color-btn" data-color="#FE840E">&nbsp;</div>
+                        <div><p>#FE840E</p></div>
+                    </div>
+
+                    <div class="color10">
+                        <div class="color-btn" data-color="#FFD662">&nbsp;</div>
+                        <div><p>#FFD662</p></div>
+                    </div>
+
+                    <div class="color11">
+                        <div class="color-btn" data-color="#616247">&nbsp;</div>
+                        <div><p>#616247</p></div>
+                    </div>
+
+                    <div class="color12">
+                        <div class="color-btn" data-color="#F0EAD6">&nbsp;</div>
+                        <div><p>#F0EAD6</p></div>
+                    </div>
+                </div>
+
+                <div class="color-group4">
+                    <div class="color13">
+                        <div class="color-btn" data-color="#FF6F61">&nbsp;</div>
+                        <div><p>#FF6F61</p></div>
+                    </div>
+
+                    <div class="color14">
+                        <div class="color-btn" data-color="#00539C">&nbsp;</div>
+                        <div><p>#00539C</p></div>
+                    </div>
+
+                    <div class="color15">
+                        <div class="color-btn" data-color="#E8B5CE">&nbsp;</div>
+                        <div><p>#E8B5CE</p></div>
+                    </div>
+
+                    <div class="color16">
+                        <div class="color-btn" data-color="#615550">&nbsp;</div>
+                        <div><p>#615550</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+</div>
+
+<div class="link-box">
+    <div class="link-container">
+        <div class="contact-links">
+            <h1>Yhteystiedot</h1>
+        
+            <div class="icons-center">
+                <div><img src="assets/kmt/Location.png" alt="osoite" class="link-box-incons"></div>
+                <div><p class="p1">Kotkantie 3, 90250 Oulu</p></div>
+            </div>
+          
+            <div class="icons-center">
+                <div><img src="assets/kmt/Email.png" alt="sposti" class="link-box-incons"></div>
+                <div><p class="p1">info@kotkantienmaalaus.fi</p></div>
+            </div>
+          
+            <div class="icons-center">
+                <div><img src="assets/kmt/Phone.png" alt="puhelin" class="link-box-incons"></div>
+                <div><p class="p1">044 999 888 99</p></div>
+            </div>
+          
+            <div class="icons-center">
+                <div><img src="assets/kmt/Facebook.png" alt="facebook" class="link-box-incons"></div>
+                <div><a href="https://www.facebook.com/ProgrammersCreateLife" class="p1">Facebook</a></div>
+            </div>
+          
+            <div class="icons-center">
+                <div><img src="assets/kmt/Instagram.png" alt="instagram" class="link-box-incons"></div>
+                <div><a href="https://www.instagram.com/jorraptor/" class="p1">Instagram</a></div>
+            </div>
+          
+        </div>
+        <div class="KMT">
+            <h1>KMT</h1>
+            <a href="kmt.html" class="p1">Etusivu</a>
+            <a href="Palvelut.html" class="p1">Palvelut</a>
+            <a href="Galleria.html" class="p1">Galleria</a>
+            <a href="Värien testaus.html" class="p1">Värikartta</a>
+            <a href="Yhteystiedot.html" class="p1">Yhteystiedot</a>
+        </div>
+    </div>
+  </div>
+  <div class="footer"><p class="p1">&copy; Kotkantien maalaus ja tapetointi<br>2010-2023</p></div>
+</body>
+</html>
